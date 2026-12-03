@@ -1,4 +1,6 @@
-<p align="center"><img src="https://avatars.githubusercontent.com/u/2645408?v=4" width="88" alt="极光官方标识"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/jiguang-ai/.github/main/profile/aurora-logo.png" width="104" alt="极光官方标识"></p>
+
+![极光 AI 产品工具集，连接开发、集成与运营](https://raw.githubusercontent.com/jiguang-ai/.github/main/profile/ai-tools-banner.svg)
 
 # 极光 AI 产品工具集
 
@@ -24,7 +26,7 @@ jiguang-cli doctor --json
 
 安装后核对产品和 Skill 状态，重新加载受支持的 Agent。本地诊断与公开资料查询无需登录；账号查询或推送需要浏览器明确授权。修改、构建和发送分别确认，提交不等于设备收到。
 
-当前文档对应已发布预发布版本 0.1.2-beta.2，版本及配套包以官方 npm 记录为准。
+发行版本与配套包以官方 npm 记录为准。
 
 ## 极光官方资源
 

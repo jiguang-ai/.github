@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">极光 AI 产品工具集</title><desc id="desc">连接开发、集成与运营</desc>
+<defs><linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#eef6ff"/><stop offset="1" stop-color="#e8edff"/></linearGradient><linearGradient id="accent"><stop stop-color="#007dec"/><stop offset="1" stop-color="#3c64f0"/></linearGradient></defs>
+<rect width="1200" height="280" rx="24" fill="url(#background)"/>
+<circle cx="1130" cy="260" r="225" fill="none" stroke="#007dec" stroke-opacity=".08" stroke-width="80"/>
+<circle cx="1120" cy="260" r="120" fill="none" stroke="#3c64f0" stroke-opacity=".08" stroke-width="32"/>
+<rect x="64" y="62" width="56" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="64" y="135" fill="#0b2640" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="46" font-weight="600">极光 AI 产品工具集</text>
+<text x="64" y="191" fill="#435a73" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="24">连接开发、集成与运营</text>
+</svg>
