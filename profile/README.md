@@ -10,7 +10,7 @@
 
 | 工具 | 用途 | 开始使用 |
 | --- | --- | --- |
-| [Jiguang CLI Skill](https://github.com/jiguang-ai/jiguang-cli) | CLI 安装、登录授权、升级与工具管理 | 阅读安装说明，核对本机运行环境 |
+| [Jiguang CLI](https://github.com/jiguang-ai/jiguang-cli) | CLI 安装、登录授权、升级与工具管理 | 阅读安装说明，核对本机运行环境 |
 | [Jiguang Skill](https://github.com/jiguang-ai/jiguang-skill) | SDK 集成、工程与日志诊断、应用和消息查询、单设备验证推送 | 说明目标，按工作流调用并解释结果 |
 
 ## 快速安装
