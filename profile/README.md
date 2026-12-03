@@ -1,12 +1,12 @@
 <p align="center"><img src="https://avatars.githubusercontent.com/u/2645408?v=4" width="88" alt="极光官方标识"></p>
 
-# 极光 AI 开发者工具
+# 极光 AI 产品工具集
 
-极光 CLI 与 Skill 的官方入口。用终端或 AI 助手完成 JPush 集成诊断、官方资料查询和有权推送数据分析。
+提供开发、集成与运营相关的 AI 产品和工具。这里汇集产品入口、使用指南与官方资源，帮助你选择适合的工具。
 
-[快速开始](https://jiguang-ai.github.io/guide/getting-started) · [文档中心](https://jiguang-ai.github.io/) · [官网开发者文档](https://docs.jiguang.cn/jpush)
+[极光官网](https://www.jiguang.cn/) · [开发者文档](https://docs.jiguang.cn/jpush) · [文档中心](https://jiguang-ai.github.io/)
 
-## 选择工具
+## 当前产品
 
 | 工具 | 用途 | 开始使用 |
 | --- | --- | --- |
@@ -28,4 +28,4 @@ jiguang-cli doctor --json
 
 ## 极光官方资源
 
-[极光官网](https://www.jiguang.cn/) · [开发者文档](https://docs.jiguang.cn/jpush) · [极光官方开源组织 jpush](https://github.com/jpush) · [CLI／Skill 文档中心源码](https://github.com/jiguang-ai/jiguang-ai.github.io)
+[极光官网](https://www.jiguang.cn/) · [开发者文档](https://docs.jiguang.cn/jpush) · [极光官方开源组织 jpush](https://github.com/jpush) · [文档中心源码](https://github.com/jiguang-ai/jiguang-ai.github.io)
