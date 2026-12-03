@@ -28,4 +28,4 @@ jiguang-cli doctor --json
 
 ## 极光官方资源
 
-[极光官网](https://www.jiguang.cn/) · [开发者文档](https://docs.jiguang.cn/jpush) · [极光官方开源组织 jpush](https://github.com/jpush) · [文档中心源码](https://github.com/jiguang-ai/jiguang-ai.github.io)
+[极光官网](https://www.jiguang.cn/) · [开发者文档](https://docs.jiguang.cn/jpush) · [极光官方开源组织 jpush](https://github.com/jpush)
