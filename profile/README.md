@@ -1,5 +1,3 @@
-<p align="center"><img src="https://raw.githubusercontent.com/jiguang-ai/.github/main/profile/aurora-logo.png" width="104" alt="极光官方标识"></p>
-
 ![极光 AI 产品工具集，连接开发、集成与运营](https://raw.githubusercontent.com/jiguang-ai/.github/main/profile/ai-tools-banner.svg)
 
 # 极光 AI 产品工具集
